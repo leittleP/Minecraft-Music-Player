@@ -1,0 +1,10 @@
+# Gradle / 构建产物
+.gradle/
+build/
+versions/*/build/
+versions/*/.gradle/
+logs/
+*.log
+
+# 系统文件
+.DS_Store
